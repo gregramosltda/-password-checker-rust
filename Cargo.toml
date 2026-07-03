@@ -1,0 +1,14 @@
+[package]
+name = "password-checker"
+version = "1.0.0"
+edition = "2021"
+authors = ["Seu Nome <seu-email@email.com>"]
+description = "CLI tool for password strength checking and hashing with Argon2/Bcrypt"
+license = "MIT"
+
+[dependencies]
+argon2 = "0.5"
+bcrypt = "0.15"
+colored = "2.1"
+clap = { version = "4.4", features = ["derive"] }
+rand = "0.8"
